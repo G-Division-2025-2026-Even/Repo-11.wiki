@@ -1,31 +1,31 @@
 
-```mermaid
+<h1><b> Spur Gear-1</b></h1>
+<img width="860" height="1280" alt="image" src="https://github.com/user-attachments/assets/0119dfa9-34e6-4322-a31a-72929dc6c3e7" />
 
-flowchart TD
-    A([Start]) --> B[Clipping of paper]
-    B --> C[Image insertion]
-    C --> D{Detection of format}
+<h1><b> Spur Gear-2</b></h1>
+<img width="911" height="1280" alt="image" src="https://github.com/user-attachments/assets/fd5e6122-0fdb-4ecd-b0a6-070acae10713" />
 
-    D -- Not Proper --> E[LED red on]
-    E --> C
+<h1><b> Spur Gear-3</b></h1>
+<img width="895" height="1280" alt="image" src="https://github.com/user-attachments/assets/f8ccdf31-c3c6-4b0e-acda-d9ffe3b5023b" />
 
-    D -- Proper --> F[LED green on]
-    F --> G[Converting to machine level]
-    G --> H{Servo on}
+<h1><b> Sliding Arms</b></h1>
+<img width="841" height="1280" alt="image" src="https://github.com/user-attachments/assets/d3a05baf-1ea9-4567-836f-5910c3382cc4" />
+<h1><b> Pen Holder</b></h1>
+<img width="844" height="1280" alt="image" src="https://github.com/user-attachments/assets/8e56e7ca-343b-489b-babd-e5e7d5dd2c52" />
 
-    H --> I[Stepper X on]
-    H --> J[Stepper Y on]
+<img width="901" height="1280" alt="image" src="https://github.com/user-attachments/assets/67caec12-a106-4d34-ba9a-3a5d02007898" />
 
-    I --> K[Servo off]
-    J --> K
+<h1><b> Final Model Base Plate</b></h1>
+<img width="1484" height="1032" alt="WhatsApp Image 2026-04-25 at 11 28 09" src="https://github.com/user-attachments/assets/956b24b4-dcef-4e81-9082-04b58070a964" />
 
-    K --> L{"Process completion?"}
+<h1><b> Motor Bracket</b></h1>
+<img width="843" height="1280" alt="image" src="https://github.com/user-attachments/assets/711943a5-1db5-4892-a177-bb6ffb1e14af" />
+<h1><b>6.3 Circuit Daigram</b></h1>
+<img width="1366" height="657" alt="WhatsApp Image 2026-04-25 at 10 03 29" src="https://github.com/user-attachments/assets/387eb953-9536-40b2-a800-f8992e8e453c" />
 
-    L -- NO --> H
-    L -- YES --> M[LED screen off]
+<h1><b> Flow Chart</b></h1>
+<img width="887" height="1774" alt="image" src="https://github.com/user-attachments/assets/951ed54a-e56a-4d2d-8689-bc0d98676e6f" />
 
-    M --> N([Stop])
-```
 
 <h1><b>6.12D Sketches of all parts</b></h1>
 
