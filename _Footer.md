@@ -1,6 +1,6 @@
 
-<h1><b>6.4 Flow chart</b></h1>
 ```mermaid
+
 flowchart TD
     A([Start]) --> B[Clipping of paper]
     B --> C[Image insertion]
