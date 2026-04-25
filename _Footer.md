@@ -1,4 +1,32 @@
 
+<h1><b>6.4 Flow chart</b></h1>
+```mermaid
+flowchart TD
+    A([Start]) --> B[Clipping of paper]
+    B --> C[Image insertion]
+    C --> D{Detection of format}
+
+    D -- Not Proper --> E[LED red on]
+    E --> C
+
+    D -- Proper --> F[LED green on]
+    F --> G[Converting to machine level]
+    G --> H{Servo on}
+
+    H --> I[Stepper X on]
+    H --> J[Stepper Y on]
+
+    I --> K[Servo off]
+    J --> K
+
+    K --> L{"Process completion?"}
+
+    L -- NO --> H
+    L -- YES --> M[LED screen off]
+
+    M --> N([Stop])
+```
+
 <h1><b>6.12D Sketches of all parts</b></h1>
 
 <h1><b>3.1 Bill of Material</b></h1>
