@@ -20,6 +20,16 @@
 
 <h1><b> Motor Bracket</b></h1>
 <img width="843" height="1280" alt="image" src="https://github.com/user-attachments/assets/711943a5-1db5-4892-a177-bb6ffb1e14af" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/2b0a4c2f-af6f-4d53-a33c-403b4d4bf7e8" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/ff2ffe67-c427-4b2f-b4ad-b30b6c1b34f3" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/234e94a1-977e-4d4d-9694-646d63ca2349" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/e4061c0d-4cba-4b03-8206-4b428bb718d3" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/1d614c49-e5fd-4a39-85f9-e54abd7c6507" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/9fcc5d60-f771-4d3a-8f1d-9e9508293872" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/e9eca72f-cc1a-4a03-9250-f2a02b0dc293" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/e326ca40-5b87-4c81-b238-1e05bb661baf" />
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/a7349a44-f9b6-472b-85ce-964ce2008849" />
+
 <h1><b>6.3 Circuit Daigram</b></h1>
 <img width="1366" height="657" alt="WhatsApp Image 2026-04-25 at 10 03 29" src="https://github.com/user-attachments/assets/387eb953-9536-40b2-a800-f8992e8e453c" />
 
